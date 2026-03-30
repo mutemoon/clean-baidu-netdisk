@@ -1,0 +1,58 @@
+{
+  "permissions": {
+    "deny": [
+      "AskUserQuestion",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "Edit",
+      "EnterPlanMode",
+      "EnterWorktree",
+      "ExitPlanMode",
+      "ExitWorktree",
+      "Glob",
+      "Grep",
+      "KillShell",
+      "ListMcpResourcesTool",
+      "LSP",
+      "NotebookEdit",
+      "Read",
+      "ReadMcpResourceTool",
+      "Skill",
+      "Task",
+      "TaskCreate",
+      "TaskGet",
+      "TaskList",
+      "TaskOutput",
+      "TaskUpdate",
+      "TodoWrite",
+      "WebFetch",
+      "WebSearch",
+      "Write",
+
+      "mcp__ide__executeCode",
+      "mcp__ide__getDiagnostics"
+    ],
+    "allow": [
+      "mcp__baidu-netdisk__file_copy",
+      "mcp__baidu-netdisk__file_doc_list",
+      "mcp__baidu-netdisk__file_image_list",
+      "mcp__baidu-netdisk__file_keyword_search",
+      "mcp__baidu-netdisk__file_list",
+      "mcp__baidu-netdisk__file_list",
+      "mcp__baidu-netdisk__file_meta",
+      "mcp__baidu-netdisk__file_move",
+      "mcp__baidu-netdisk__file_rename",
+      "mcp__baidu-netdisk__file_semantics_search",
+      "mcp__baidu-netdisk__file_sharelink_set",
+      "mcp__baidu-netdisk__file_upload_by_content",
+      "mcp__baidu-netdisk__file_upload_by_url",
+      "mcp__baidu-netdisk__file_video_list",
+      "mcp__baidu-netdisk__get_quota",
+      "mcp__baidu-netdisk__get_quota",
+      "mcp__baidu-netdisk__make_dir",
+      "mcp__baidu-netdisk__user_info"
+    ]
+  }
+}
